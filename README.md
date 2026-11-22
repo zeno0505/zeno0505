@@ -61,10 +61,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - 2026-11-21 · [비용 부채를 줄이며 기능 개발을 이어 가는 마이그레이션 자동화 팀 꾸리기](https://zeno0505.github.io/dev-articles/2026/11/21/migration-automation-team-while-paying-down-cost-debt/)<br><sub>경로별 부분배포로 마이그레이션하는 동안에는 한 컨테이너에서 Nuxt2와 Nuxt4 프로세스를 같이 띄워야…</sub>
+- 2026-11-20 · [보이지 않는 UI를 미리 그리지 않고 상호작용 시점에 붙이기](https://zeno0505.github.io/dev-articles/2026/11/20/mount-hidden-ui-on-interaction/)<br><sub>관리자 화면의 테이블이 20행밖에 안 되는데 열릴 때마다 메인 스레드를 1초 넘게 막았습니다. 원인은 행…</sub>
 - 2026-11-20 · [알지만 여력이 없던 일을 별도 사용량으로 돌리기](https://zeno0505.github.io/dev-articles/2026/11/20/run-known-but-unstaffed-checks-on-separate-usage/)<br><sub>오류 모니터링, 접근성, 검색 최적화처럼 필요한 줄 알면서도 밀리던 점검을 개발과 따로 집계되는 사용량으로…</sub>
 - 2026-11-20 · [QA 부하를 줄이기 위한 테스트 플랫폼 제작기](https://zeno0505.github.io/dev-articles/2026/11/20/test-platform-to-reduce-qa-load/)<br><sub>에이전트 덕에 개발이 쉬워진 만큼 버그도 늘었고, 에이전트가 자기 작업의 신뢰도를 보장하려면 판정부터 믿을…</sub>
 - 2026-11-20 · [실패한 에이전트 하네스, dailyagent 돌아보기](https://zeno0505.github.io/dev-articles/2026/11/20/failed-agent-harness-dailyagent-retrospective/)<br><sub>노션 태스크를 변경 요청까지 잇던 dailyagent는 끝까지 돌아갔고 변경 요청 대부분이 병합되었지만…</sub>
-- 2026-11-20 · [Nuxt4를 품는 모노레포에서 경로별 부분배포로 마이그레이션 이어 가기](https://zeno0505.github.io/dev-articles/2026/11/20/partial-deploy-by-path-in-nuxt4-monorepo/)<br><sub>마이그레이션이 기능 개발 속도를 따라가지 못해, 옮긴 경로부터 먼저 내보내는 경로별 부분배포를 Nuxt4를…</sub>
 <!-- BLOG-POST-LIST:END -->
 
 [전체 글 보기 →](https://zeno0505.github.io/dev-articles/)
