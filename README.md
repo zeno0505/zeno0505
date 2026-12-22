@@ -60,7 +60,7 @@
 ## ✍️ 최근 회고
 
 <!-- BLOG-POST-LIST:START -->
-- 2026-12-18 · [서비스 AI의 반출 정책을 접근 권한과 저작권 두 축으로 나누기](https://zeno0505.github.io/dev-articles/2026/12/18/open-io-boundaries/)<br><sub>같은 쇼핑 시나리오를 카나나와 메타 뮤즈에 그대로 돌려 비교했습니다. 서비스 안 AI와 제3자 외부…</sub>
+- 2026-12-18 · [서비스 AI의 반출 정책을 접근 권한과 저작권으로 나누기](https://zeno0505.github.io/dev-articles/2026/12/18/open-io-boundaries/)<br><sub>같은 쇼핑 시나리오를 카나나와 메타 뮤즈에 그대로 돌려 비교했습니다. 서비스 안 AI와 제3자 외부…</sub>
 - 2026-12-12 · [서비스 안 AI의 입출력을 개인 에이전트에 열어 두기](https://zeno0505.github.io/dev-articles/2026/12/12/service-ai-open-io/)<br><sub>크리스마스 선물 포장 재료를 고르려고 카나나 AI를 써 봤는데, 카나나 AI에서 입출력이 막히는 바람에…</sub>
 - 2026-11-21 · [비용 부채를 줄이며 기능 개발을 이어 가는 마이그레이션 자동화 팀 꾸리기](https://zeno0505.github.io/dev-articles/2026/11/21/migration-automation-team-while-paying-down-cost-debt/)<br><sub>경로별 부분배포로 마이그레이션하는 동안에는 한 컨테이너에서 Nuxt2와 Nuxt4 프로세스를 같이 띄워야…</sub>
 - 2026-11-20 · [보이지 않는 UI를 미리 그리지 않고 상호작용 시점에 붙이기](https://zeno0505.github.io/dev-articles/2026/11/20/mount-hidden-ui-on-interaction/)<br><sub>관리자 화면의 테이블이 20행밖에 안 되는데 열릴 때마다 메인 스레드를 1초 넘게 막았습니다. 원인은 행…</sub>
